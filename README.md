@@ -15,5 +15,4 @@ Most of my work is in **Python, TypeScript, PHP, and JavaScript**, and I'm comfo
 #### How I like to work
 
 - Ship something small that works, then iterate.
-- Write the README I'd want to find.
 - Pick the right tool for the problem, even if it means learning a new one.
