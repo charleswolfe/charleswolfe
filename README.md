@@ -16,3 +16,7 @@ Most of my work is in **Python, TypeScript, PHP, and JavaScript**, and I'm comfo
 
 - Ship something small that works, then iterate.
 - Pick the right tool for the problem, even if it means learning a new one.
+
+#### Find me elsewhere
+
+[X / Twitter](https://x.com/chuck_wolfe) · [Hugging Face](https://huggingface.co/chuck9)
